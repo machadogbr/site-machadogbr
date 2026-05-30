@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Página não encontrada — Gabriel Machado</title>
+<meta name="robots" content="noindex"/>
+<style>
+:root{--off:#F4F0E6;--navy:#0D1F3C;--yellow:#E8C547;--charcoal:#2B2B2B;--gray:#666}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--off);color:var(--charcoal);font-family:'Plus Jakarta Sans','Helvetica Neue',Arial,sans-serif;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2rem}
+.num{font-family:Georgia,serif;font-size:clamp(6rem,20vw,12rem);line-height:1;color:var(--navy);opacity:.08;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);user-select:none;pointer-events:none}
+.wrap{position:relative;z-index:1;max-width:480px}
+.tag{display:inline-flex;align-items:center;gap:.5rem;background:var(--navy);color:var(--off);padding:.35rem 1rem;border-radius:100px;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin-bottom:2rem}
+.tag-dot{width:6px;height:6px;border-radius:50%;background:var(--yellow)}
+h1{font-family:Georgia,serif;font-size:clamp(2rem,5vw,3rem);color:var(--navy);line-height:1.1;margin-bottom:1rem}
+h1 em{font-style:italic;color:var(--charcoal)}
+p{font-size:.95rem;color:var(--gray);line-height:1.75;margin-bottom:2.5rem}
+a.btn{display:inline-flex;align-items:center;gap:.6rem;background:var(--navy);color:var(--off);padding:.9rem 2rem;border-radius:100px;font-size:.9rem;font-weight:600;text-decoration:none;transition:background .25s,transform .2s}
+a.btn:hover{background:var(--charcoal);transform:translateY(-2px)}
+</style>
+</head>
+<body>
+<div class="num">404</div>
+<div class="wrap">
+  <div class="tag"><span class="tag-dot"></span>Erro 404</div>
+  <h1>Página <em>não encontrada.</em></h1>
+  <p>Esse endereço não existe ou foi movido.<br/>Volte para o início e continue explorando.</p>
+  <a href="/" class="btn">← Voltar para o início</a>
+</div>
+</body>
+</html>

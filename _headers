@@ -1,0 +1,31 @@
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: https://mir-s3-cdn-cf.behance.net https://mir-cdn.behance.net https://c4.behance.net https://mir-s3.behance.net; connect-src 'self' https://gabriel-wpp-worker.gabrielmachado272006.workers.dev; frame-ancestors 'none'
+  Cache-Control: public, max-age=3600
+
+/index.html
+  Cache-Control: no-cache
+
+/og-image.jpg
+  Cache-Control: public, max-age=604800
+
+/style.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/main.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/sitemap.xml
+  Content-Type: application/xml; charset=utf-8
+  Cache-Control: public, max-age=86400
+
+/robots.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=86400

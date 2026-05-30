@@ -1,0 +1,9 @@
+name = "gabriel-wpp-worker"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+
+[vars]
+ENVIRONMENT = "production"
+
+# CHATIOPS_TOKEN é um Secret — nunca coloque aqui
+# Configure via: npx wrangler secret put CHATIOPS_TOKEN

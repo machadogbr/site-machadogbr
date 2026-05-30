@@ -1,0 +1,14 @@
+{
+  "name": "Gabriel Machado. Estrategista Visual",
+  "short_name": "machadogbr",
+  "description": "Design que converte e constrói autoridade.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0D1F3C",
+  "background_color": "#F4F0E6",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" },
+    { "src": "/og-image.jpg", "sizes": "1200x630", "type": "image/jpeg" }
+  ]
+}
